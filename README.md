@@ -20,7 +20,7 @@ Não utilizamos papéis isolados fora do Time Scrum. Especialidades técnicas (c
 | :--- | :--- | :--- |
 | **Product Owner (PO)** | **Fixer** | Negocia o contrato com stakeholders, escreve e prioriza o *Product Backlog* por valor de negócio. |
 | **Scrum Master (SM)** | **Ripperdoc / Líder Tático** | Facilita os ritos, protege o ritmo sustentável da equipe, remove bloqueios e garante o cumprimento do processo. |
-| **Developers** | **Netrunners & Techs** | Projetam, codificam (em pares), testam e implantam o sistema. Inclui funções rotativas de **Sentinela de ICE** (foco em testes/QA) e **Wiper/Sweeper** (foco em refatoração). |
+| **Developers** | **Netrunners & Techs** | Projetam, codificam (em pares), testam e implantam o sistema. Inclui funções rotativas de **ICEbreaker** (foco em testes/QA) e **Netrunners & Techs** (foco em refatoração). |
 
 ---
 

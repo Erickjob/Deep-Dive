@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Deep Dive — Scrum + XP</title>
+  <meta name="description" content="Site cyberpunk que apresenta o Deep Dive, um processo de software que combina Scrum e XP.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@300;400;500;600&family=Share+Tech+Mono&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">DEEP<b>DIVE</b></div>
+    <ul>
+      <li><a href="#narrativa">Narrativa</a></li>
+      <li><a href="#processo">Processo</a></li>
+      <li><a href="#missao">Missão</a></li>
+      <li><a href="#papeis">Papéis</a></li>
+      <li><a href="#artefatos">Artefatos</a></li>
+      <li><a href="#teste">Teste</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="topo">
+    <div class="mono c">&gt; conectando à Rede... <span class="y">[ok]</span></div>
+    <h1>DEEP<span>DIVE</span></h1>
+    <p class="sub">Scrum + XP. Um mergulho imersivo na construção do software do cliente.</p>
+    <div class="btns">
+      <a class="btn b1" href="#missao">Iniciar missão</a>
+      <a class="btn b2" href="#papeis">Ver a equipe</a>
+    </div>
+  </section>
+
+  <section id="narrativa">
+    <div class="narr">
+      <div>
+        <div class="tag">// arquivo_001.log</div>
+        <h2>Narrativa</h2>
+        <p>Em um futuro distópico, onde a tecnologia se fundiu à própria estrutura da sociedade e <span class="m">megacorporações dominam o mundo</span>, a informação é poder e a eficiência é uma exigência. Não há espaço para falhas ou projetos amadores.</p>
+        <p>Equipes especializadas de <span class="c">Netrunners &amp; Techs</span> recebem missões para desenvolver soluções tecnológicas. Cada operação começa com um <span class="m">Fixer</span>, que coleta informações e define os objetivos junto ao cliente.</p>
+        <p>O trabalho é dividido em <span class="y">Sprints</span>: cada incremento passa por testes, varreduras contra ICE e ajustes antes de ser implantado. Ao final, a equipe se reúne no <span class="m">Afterlife</span> para avaliar os resultados.</p>
+        <p class="big">Missão após missão, o Deep Dive transforma necessidades em soluções tecnológicas.</p>
+      </div>
+      <div class="collage">
+        <div class="img i1"></div>
+        <div class="img i2"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="processo">
+    <div class="tag">// visao_geral.sys</div>
+    <h2>Visão geral</h2>
+    <p style="max-width:1100px;margin-bottom:46px">O Deep Dive (o mergulho) combina o melhor de duas metodologias ágeis — <span class="c">Scrum</span> e <span class="m">XP</span> — garantindo um mergulho mais imersivo na construção do objeto final do cliente.</p>
+    <div class="grid3">
+      <div class="card"><span class="m mono">01</span><h3>O que é processo?</h3>Um conjunto estruturado de atividades, métodos, papéis e ferramentas usados para criar, testar, entregar e manter um sistema. É o “passo a passo” que ajuda a equipe a produzir software com qualidade, no prazo e com controle de custos.</div>
+      <div class="card"><span class="m mono">02</span><h3>Scrum</h3>Gerência e organização: sprint, backlog, planejamento e revisão. É o esqueleto tático de cada operação.</div>
+      <div class="card"><span class="m mono">03</span><h3>XP</h3>Práticas técnicas de engenharia e qualidade de código: TDD, programação em pares, propriedade coletiva e metáfora do sistema.</div>
+    </div>
+    <h3 style="margin:70px 0 24px;font-size:24px" class="c">Diagrama de atividades</h3>
+    <div class="diagram-stage">
+      <div class="diagram-image">
+        <img src="docs/diagrama-atividades.png" alt="Diagrama de atividades completo do processo Deep Dive">
+      </div>
+    </div>
+  </section>
+
+  <section id="missao">
+    <div class="tag">// missao.exe</div>
+    <h2>A missão</h2>
+    <p class="mono" style="font-size:18px">Clique em cada etapa para explorar o mergulho.</p>
+    <div class="bar"><div id="bar"></div></div>
+    <div class="steps" id="steps"></div>
+    <div class="det" id="det"></div>
+  </section>
+
+  <section id="papeis">
+    <div class="tag">// equipe.db</div>
+    <h2>Papéis</h2>
+    <div class="roles" id="roles"></div>
+    <div class="pd" id="pd"></div>
+  </section>
+
+  <section id="artefatos">
+    <div class="tag">// artefatos.dat</div>
+    <h2>Artefatos</h2>
+    <div class="term">
+      <div class="tb"><i></i><i></i><i></i><span style="margin-left:14px;color:var(--mu)">root@afterlife:~/artefatos</span></div>
+      <div id="arts"></div>
+    </div>
+  </section>
+
+  <section id="teste">
+    <div class="tag">// varredura_ice.test</div>
+    <h2>Teste de integração</h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <footer class="mono">DEEPDIVE // Scrum + XP // fim da transmissão</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

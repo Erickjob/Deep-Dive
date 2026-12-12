@@ -1,0 +1,31 @@
+@startuml
+title Activity Diagram0
+
+start
+:Contrato;
+
+partition "Sprint" {
+  repeat
+    :Mapeamento de Topologia;
+
+    fork
+      :Testes unitários e\ndocumentação;
+    fork again
+      :Interface;
+    fork again
+      :Imersão Profunda;
+    end fork
+
+    repeat
+      :Varredura Contra ICE;
+    backward:Recalibração;
+    repeat while (Bugs encontrados?) is (Sim) not (Não)
+
+    :Extração;
+  repeat while (Sistema completo?) is (Não) not (Sim)
+}
+
+:Upload;
+:Debriefing Pós-Missão;
+stop
+@enduml

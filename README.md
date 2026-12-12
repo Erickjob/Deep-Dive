@@ -38,7 +38,52 @@ Não utilizamos papéis isolados fora do Time Scrum. Especialidades técnicas (c
 
 ---
 
-## 📦 4. Artefatos do Processo
+## 🧩 4. Diagrama de Atividades
+
+![Diagrama de atividades do processo Deep Dive](docs/diagrama-atividades.png)
+
+### Código PlantUML
+
+```plantuml
+@startuml
+title Activity Diagram
+
+start
+:Contrato;
+
+partition "Sprint" {
+  repeat
+    :Mapeamento de Topologia;
+    note right: Daily Scrum
+
+    fork
+      :Testes unitários e\ndocumentação;
+    fork again
+      :Interface;
+    fork again
+      :Imersão Profunda;
+    end fork
+
+    repeat
+      :Varredura Contra ICE;
+    backward:Recalibração;
+    repeat while (Bugs encontrados?) is (Sim) not (Não)
+
+    :Extração;
+  repeat while (Sistema completo?) is (Não) not (Sim)
+}
+
+:Upload;
+:Debriefing Pós-Missão;
+stop
+@enduml
+```
+
+O código-fonte do diagrama está em [`docs/diagrama-atividade.puml`](docs/diagrama-atividade.puml), e a imagem renderizada em [`docs/diagrama-atividades.png`](docs/diagrama-atividades.png).
+
+---
+
+## 📦 5. Artefatos do Processo
 
 | Artefato | Etapa de Origem | Descrição |
 | :--- | :--- | :--- |
@@ -52,7 +97,7 @@ Não utilizamos papéis isolados fora do Time Scrum. Especialidades técnicas (c
 
 ---
 
-## 🎨 5. Guia de Estilo e Estrutura do Site (Para o Desenvolvimento Front-End)
+## 🎨 6. Guia de Estilo e Estrutura do Site (Para o Desenvolvimento Front-End)
 
 ### Estrutura de Pastas Sugerida
 ```text
@@ -63,5 +108,10 @@ Não utilizamos papéis isolados fora do Time Scrum. Especialidades técnicas (c
 ├── js/
 │   └── main.js         # Interatividade (filtros de etapas/papéis, modais de artefatos)
 ├── assets/
-│   └── diagrama-uml.png # Diagrama de Atividades atualizado do Deep Dive
+│   └── Imagens utilizadas na narrativa e nos papéis
+├── docs/
+│   ├── diagrama-atividade.puml # Código-fonte PlantUML
+│   └── diagrama-atividades.png # Diagrama renderizado
 └── README.md
+```
+
